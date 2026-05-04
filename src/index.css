@@ -13,15 +13,10 @@ html {
 }
 
 body {
-  color: rgb(248, 250, 252);
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(30, 41, 59)
-    )
-    rgb(15, 23, 42);
+  color: #1e293b;
+  background-color: #f8faff;
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
+  line-height: 1.6;
   font-weight: 400;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -35,38 +30,48 @@ body {
 }
 
 .container-max {
-  @apply max-w-7xl mx-auto;
+  @apply max-w-6xl mx-auto;
 }
 
 .gradient-text {
-  @apply bg-gradient-to-r from-blue-400 to-purple-600 bg-clip-text text-transparent;
+  @apply bg-gradient-to-r from-blue-600 to-violet-600 bg-clip-text text-transparent;
 }
 
 .card-hover {
-  @apply transition-all duration-300 hover:transform hover:scale-105 hover:shadow-xl;
+  @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
 }
 
-/* Responsive text utilities */
-@media (max-width: 640px) {
-  .text-responsive-xl {
-    @apply text-2xl;
-  }
-  .text-responsive-lg {
-    @apply text-xl;
-  }
-  .text-responsive-base {
-    @apply text-sm;
-  }
+.section-title {
+  @apply text-3xl sm:text-4xl font-bold text-slate-800 mb-4;
 }
 
-@media (min-width: 641px) {
-  .text-responsive-xl {
-    @apply text-4xl;
-  }
-  .text-responsive-lg {
-    @apply text-2xl;
-  }
-  .text-responsive-base {
-    @apply text-base;
-  }
+.section-subtitle {
+  @apply text-gray-500 text-base sm:text-lg mb-12 max-w-xl mx-auto;
+}
+
+.tag {
+  @apply bg-blue-50 text-blue-600 px-3 py-1 rounded-full text-xs font-semibold;
+}
+
+/* iOS 26 Liquid Glass Button */
+.glass-btn {
+  position: relative;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 
+    0 4px 24px rgba(59, 130, 246, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+}
+
+.glass-btn:hover {
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow: 
+    0 8px 32px rgba(59, 130, 246, 0.2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.04);
+  transform: translateY(-2px) scale(1.02);
 }

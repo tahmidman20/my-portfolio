@@ -7,6 +7,7 @@ export interface Project {
   technologies: string[]
   liveLink: string
   githubLink: string
+  serverGithubLink?: string
   challenges: string[]
   futureImprovements: string[]
   features: string[]
@@ -16,6 +17,50 @@ export interface Project {
 export const projectsData: Project[] = [
   {
     id: 1,
+    title: 'RiskRadar – Fraud Detection Web App',
+    description: 'A powerful fraud detection web application that helps identify and analyze suspicious activities and potential risks in real-time.',
+    longDescription: `RiskRadar is an advanced fraud detection web application designed to help businesses and individuals identify, monitor, and mitigate fraudulent activities. Built with modern web technologies, this platform provides real-time risk analysis and comprehensive fraud detection capabilities.
+
+The application features an intuitive dashboard that displays risk scores, suspicious activity alerts, and detailed fraud analysis reports. Users can monitor transactions, track suspicious patterns, and receive instant notifications when potential fraud is detected.
+
+The frontend is built with React.js, providing a responsive and interactive user interface with real-time data visualization. The backend leverages Node.js and Express.js to process and analyze data efficiently, while MongoDB stores transaction records and risk profiles.
+
+Key technical implementations include real-time risk scoring algorithms, pattern recognition for fraud detection, user authentication and role-based access control, comprehensive reporting and analytics, and an alert system for immediate fraud notifications.`,
+    image: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&h=600&fit=crop',
+    technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Firebase', 'JWT', 'Tailwind CSS', 'Chart.js'],
+    liveLink: 'https://riskradar-app.web.app/',
+    githubLink: 'https://github.com/HasinIshrakK/risk_radar',
+    serverGithubLink: 'https://github.com/HasinIshrakK/risk_radar_server',
+    challenges: [
+      'Implementing real-time fraud detection algorithms',
+      'Processing and analyzing large volumes of transaction data',
+      'Creating accurate risk scoring models',
+      'Building an intuitive dashboard for complex data visualization',
+      'Ensuring data security and privacy compliance'
+    ],
+    futureImprovements: [
+      'Integrate machine learning models for better fraud prediction',
+      'Add automated fraud response and blocking system',
+      'Implement advanced analytics with predictive insights',
+      'Add multi-language support for global users',
+      'Include API integration for third-party financial systems'
+    ],
+    features: [
+      'Real-time Fraud Detection',
+      'Risk Score Analysis',
+      'Suspicious Activity Monitoring',
+      'Interactive Analytics Dashboard',
+      'Instant Alert Notifications',
+      'Transaction History Tracking',
+      'User Authentication & Roles',
+      'Detailed Fraud Reports',
+      'Pattern Recognition',
+      'Responsive Design'
+    ],
+    featured: true
+  },
+  {
+    id: 2,
     title: 'Local Chef Bazar',
     description: 'A comprehensive food delivery platform connecting local chefs with customers for authentic homemade meals.',
     longDescription: `Local Chef Bazar is an innovative food delivery platform that bridges the gap between talented local chefs and food enthusiasts seeking authentic, homemade meals. This comprehensive web application provides a marketplace where home-based chefs can showcase their culinary skills and customers can discover and order delicious, locally-prepared food.
@@ -62,7 +107,7 @@ The platform demonstrates expertise in building complex marketplace applications
     featured: true
   },
   {
-    id: 2,
+    id: 3,
     title: 'Green Nest Plants',
     description: 'An e-commerce platform for plant enthusiasts featuring plant catalog, care guides, and online shopping.',
     longDescription: `Green Nest Plants is a specialized e-commerce platform designed for plant lovers and gardening enthusiasts. This comprehensive web application combines online shopping functionality with educational content to help users discover, purchase, and care for their plants.
@@ -105,7 +150,7 @@ The application demonstrates expertise in e-commerce development, user experienc
     featured: true
   },
   {
-    id: 3,
+    id: 4,
     title: 'Online Learning Platform',
     description: 'A comprehensive e-learning platform with course management, video streaming, and interactive learning features.',
     longDescription: `A full-featured online learning platform designed to provide seamless educational experiences for both instructors and students. Built with modern web technologies, this platform offers comprehensive course management, interactive learning tools, and engaging user interfaces.
